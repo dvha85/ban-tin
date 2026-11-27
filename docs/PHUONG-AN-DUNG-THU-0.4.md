@@ -2,7 +2,7 @@
 
 **Trạng thái: đã mở kho dùng thử riêng ngày 09/11/2026 theo yêu cầu của người dùng.** Bản đang phát triển nằm ở nhánh `codex/newsroom-multichannel`; `main` chưa chứa bản đa kênh. Việc dùng thử không phải chấp thuận gộp nhánh, thay thế kho vận hành hoặc tự đăng bài.
 
-Kho dùng thử đã tạo tại `C:\Users\hadv\AppData\Local\BanTinLocal-Pilot-04`, chạy trên `http://127.0.0.1:8879/` từ mã `f15e0b1`, với `--no-refresh`. Trợ lý chủ động thực hiện một lượt đọc để chuẩn bị bản thử; kết quả là 4/4 nguồn đang bật và 70 tin trong kho tại thời điểm đó. Đây là dữ liệu nguồn thật, không phải nguồn đã được biên tập hoặc kiểm chứng; giữ kho và sao lưu nếu cần. Tự đọc định kỳ bị tắt trong phiên này, nhưng người dùng có thể chủ động chọn **Lấy tin mới**. Nếu tiến trình dừng, có thể mở lại cùng kho bằng lệnh bên dưới sau khi xác nhận đúng mã và đường dẫn; lúc đó không chọn một thư mục mới khác nếu muốn giữ các tin đã nhập.
+Kho dùng thử đã tạo tại `C:\Users\hadv\AppData\Local\BanTinLocal-Pilot-04`, đã chạy trên `http://127.0.0.1:8879/` ngày 09/11 từ mã `f15e0b1`, với `--no-refresh`. Trợ lý chủ động thực hiện một lượt đọc để chuẩn bị bản thử; kết quả là 4/4 nguồn đang bật và 70 tin trong kho tại thời điểm đó. Đây là dữ liệu nguồn thật, không phải nguồn đã được biên tập hoặc kiểm chứng; giữ kho và sao lưu nếu cần. Tự đọc định kỳ bị tắt trong phiên đó, nhưng người dùng có thể chủ động chọn **Lấy tin mới**. Ngày 27/11 không thấy tiến trình lắng nghe tại cổng 8879; sau khi xác nhận đúng mã và đường dẫn, nhấp đúp `MO-BAN-DUNG-THU-04.cmd` trong thư mục mã để mở lại cùng kho. Tệp này dừng nếu không tìm thấy `bantin.sqlite3`, không tự tạo kho rỗng thay thế; nhánh khởi động thật qua launcher chưa được kiểm tra trên kho người dùng.
 
 ## Bằng chứng và điều kiện còn mở
 
@@ -16,7 +16,7 @@ Kho dùng thử đã tạo tại `C:\Users\hadv\AppData\Local\BanTinLocal-Pilot-
 Chỉ thực hiện sau khi người dùng quyết định bắt đầu và sau khi kiểm tra trạng thái nghiệm thu còn mở. Đây là **kho dùng thử với tin thật**, khác với kho minh họa; nội dung và URL người dùng nhập sẽ được lưu thật trong thư mục được chọn.
 
 1. Xác nhận nhánh và commit cần chạy, tình trạng làm việc sạch và mã đã đẩy lên Git. Nếu mã thay đổi sau lần hồi quy gần nhất, chạy lại kiểm thử trước khi bắt đầu. Không tự gộp vào `main`.
-2. Kho dùng thử hiện tại đã được tạo riêng. Để mở lại và tiếp tục dùng kho đó, mở PowerShell trong thư mục chứa mã đã xác nhận:
+2. Kho dùng thử hiện tại đã được tạo riêng. Có thể nhấp đúp `MO-BAN-DUNG-THU-04.cmd` trong thư mục chứa mã đã xác nhận; giữ cửa sổ chạy mở. Hoặc mở PowerShell tại thư mục đó và chạy:
 
    ```powershell
    python -m newsroom --data-dir "$env:USERPROFILE\AppData\Local\BanTinLocal-Pilot-04" --port 8879 --no-refresh

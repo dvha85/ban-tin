@@ -16,6 +16,8 @@ Trợ lý biên tập tiếng Việt cho hướng nội dung **“Công nghệ m
 
 **Nhánh 0.4 đang phát triển:** để thử, nhấp đúp **`MO-BAN-MINH-HOA.cmd`**; bản này dùng cổng 8878 và thư mục dữ liệu demo riêng. Không đăng nội dung minh họa. Bản demo có thể giữ lại dữ liệu thử từ lần mở trước.
 
+Để mở lại kho dùng thử riêng đã tạo, nhấp đúp **`MO-BAN-DUNG-THU-04.cmd`**; ứng dụng dùng cổng 8879 và chỉ chạy nếu tìm thấy tệp kho thử. Nút **Lấy tin mới** hoạt động thủ công; lịch lấy tin tự động được tắt. Xem [phương án dùng thử](docs/PHUONG-AN-DUNG-THU-0.4.md) để kiểm tra đường dẫn và giới hạn trước khi sử dụng.
+
 `MO-BAN-TIN.cmd` mở kho mặc định của người dùng tại cổng 8877. Khi khởi động mã trong nhánh này, ứng dụng mở kho đó và có thể tự nâng cấp schema; **chưa chạy lệnh này với kho vận hành khi chưa quyết định triển khai**. Việc xác nhận không có SQLite cũ chỉ áp dụng tại thời điểm đã trao đổi; nếu sau này có dữ liệu cần giữ, hãy lập phương án sao lưu và thử trên bản sao trước.
 
 Giữ cửa sổ chạy mở khi sử dụng. Nếu một trang đã mở sẵn, kiểm tra nhãn MINH HỌA, cổng, thư mục dữ liệu và cửa sổ tiến trình trước khi tiếp tục: tải lại trang chỉ kết nối đến server đang chạy, không thay mã của server đó. Khi cần chạy phiên bản khác, lưu phần đang sửa và dừng đúng tiến trình cũ trước khi mở lại phiên bản cần dùng.

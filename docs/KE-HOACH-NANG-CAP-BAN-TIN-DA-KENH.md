@@ -1,6 +1,6 @@
 # Kế hoạch sửa lỗi và nâng cấp Bàn tin đa kênh
 
-## Việc còn lại — cập nhật 09/11/2026
+## Việc còn lại — cập nhật 27/11/2026
 
 Các mục dưới đây là lối tắt tới điều kiện gốc và bằng chứng, không thay thế checklist ở mục 7 và 10. Không chạy lại các phép thử đã đạt nếu không có thay đổi liên quan hoặc vấn đề cụ thể cần xác minh.
 
@@ -18,6 +18,8 @@ Không thử migration trên bản sao SQLite cũ vì người dùng xác nhận
 > REL-01 / PILOT ngày 09/11: người dùng đã xem và xác nhận mẫu đầu ra giả lập policy v6 phù hợp. Đây là phản hồi về mẫu trình bày, không phải xác nhận đăng bài, nghiệm thu toàn bộ hoặc quyết định triển khai kho vận hành.
 
 > Dùng thử ngày 09/11: theo yêu cầu của người dùng, mở kho mới riêng trên cổng 8879 từ mã `f15e0b1`, chủ động đọc 4/4 nguồn mặc định và nhận 70 tin. Đây là dữ liệu nguồn thật chưa kiểm chứng; không có bài tự đăng. Xem đường dẫn và cách mở lại tại `PHUONG-AN-DUNG-THU-0.4.md`; các điều kiện QA, policy và quyết định phát hành vẫn mở.
+
+> Dùng thử ngày 27/11: thêm `MO-BAN-DUNG-THU-04.cmd` để mở lại kho thử đã tạo, dừng khi thiếu tệp thay vì tạo kho mới. Kiểm tra tham số và nhánh thiếu kho trên thư mục tạm; chưa chạy launcher với kho người dùng. Xem `KIEM-THU.md`.
 
 > APR-03 / QA-02 ngày 09/11: người dùng xác nhận dán đúng một đoạn Facebook giả từ Edge, gồm tiếng Việt, emoji, dòng mới và nguồn. Xem phạm vi tại `KIEM-THU.md`; các mục tổng thể vẫn mở.
 

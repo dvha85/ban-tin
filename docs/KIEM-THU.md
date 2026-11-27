@@ -1,4 +1,10 @@
-# Bằng chứng kiểm thử — cập nhật 09/11/2026
+# Bằng chứng kiểm thử — cập nhật 27/11/2026
+
+## Dùng thử: mở lại đúng kho đã tạo — 27/11/2026
+
+- `MO-BAN-DUNG-THU-04.cmd` kiểm tra tệp kho thử trước khi khởi động; nếu không tìm thấy, tệp báo lỗi và không tạo kho rỗng. Khi có tệp, launcher chuyển đúng `--data-dir`, cổng 8879 và `--no-refresh` cho ứng dụng.
+- Kiểm tra trên `USERPROFILE` tạm: trường hợp thiếu tệp thoát mã 1 và không tạo thư mục; trường hợp có tệp giả dùng `python.cmd` giả xác nhận các tham số và thoát mã 0. Bộ `tests.test_startup` đạt 5/5 trước và sau thay đổi. Không mở kho thử có dữ liệu của người dùng, không kiểm tra giao diện hay khởi động thật qua launcher trong lượt này.
+
 
 ## APR-03 / QA-02: dán đoạn Facebook giả từ Edge — 09/11/2026
 
