@@ -4,6 +4,7 @@
 
 - `MO-BAN-DUNG-THU-04.cmd` kiểm tra tệp kho thử trước khi khởi động; nếu không tìm thấy, tệp báo lỗi và không tạo kho rỗng. Khi có tệp, launcher chuyển đúng `--data-dir`, cổng 8879 và `--no-refresh` cho ứng dụng.
 - Kiểm tra trên `USERPROFILE` tạm: trường hợp thiếu tệp thoát mã 1 và không tạo thư mục; trường hợp có tệp giả dùng `python.cmd` giả xác nhận các tham số và thoát mã 0. Bộ `tests.test_startup` đạt 5/5 trước và sau thay đổi. Không mở kho thử có dữ liệu của người dùng, không kiểm tra giao diện hay khởi động thật qua launcher trong lượt này.
+- Kiểm tra bổ sung cùng ngày: dùng `USERPROFILE` và SQLite tạm có một tin giả, chạy launcher với wrapper gọi Python thật và bổ sung `--no-browser`. Server thực khởi động trên cổng 8879; `/api/state` trả đúng đường dẫn kho tạm và một tin. Đã dừng đúng tiến trình thử và dọn kho tạm. Không kiểm tra thao tác tự mở trình duyệt hoặc chạy trên kho của người dùng.
 
 
 ## APR-03 / QA-02: dán đoạn Facebook giả từ Edge — 09/11/2026

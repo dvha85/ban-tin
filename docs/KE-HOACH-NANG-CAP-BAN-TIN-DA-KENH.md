@@ -19,7 +19,7 @@ Không thử migration trên bản sao SQLite cũ vì người dùng xác nhận
 
 > Dùng thử ngày 09/11: theo yêu cầu của người dùng, mở kho mới riêng trên cổng 8879 từ mã `f15e0b1`, chủ động đọc 4/4 nguồn mặc định và nhận 70 tin. Đây là dữ liệu nguồn thật chưa kiểm chứng; không có bài tự đăng. Xem đường dẫn và cách mở lại tại `PHUONG-AN-DUNG-THU-0.4.md`; các điều kiện QA, policy và quyết định phát hành vẫn mở.
 
-> Dùng thử ngày 27/11: thêm `MO-BAN-DUNG-THU-04.cmd` để mở lại kho thử đã tạo, dừng khi thiếu tệp thay vì tạo kho mới. Kiểm tra tham số và nhánh thiếu kho trên thư mục tạm; chưa chạy launcher với kho người dùng. Xem `KIEM-THU.md`.
+> Dùng thử ngày 27/11: thêm `MO-BAN-DUNG-THU-04.cmd` để mở lại kho thử đã tạo, dừng khi thiếu tệp thay vì tạo kho mới. Kiểm tra tham số, nhánh thiếu kho và server thật trên kho tạm với `--no-browser`; chưa chạy launcher với kho người dùng. Xem `KIEM-THU.md`.
 
 > APR-03 / QA-02 ngày 09/11: người dùng xác nhận dán đúng một đoạn Facebook giả từ Edge, gồm tiếng Việt, emoji, dòng mới và nguồn. Xem phạm vi tại `KIEM-THU.md`; các mục tổng thể vẫn mở.
 
